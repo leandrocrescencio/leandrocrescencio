@@ -8,13 +8,10 @@
 
 Senior Quality Engineer with **13+ years** in quality assurance and **10 years** of hands-on test automation, building automation frameworks and quality strategies for **fintech, banking, government and iGaming** platforms. I enjoy backend/API testing, event-driven and distributed systems (Kafka, AWS, Kubernetes), and building CI/CD quality gates that let teams ship with confidence.
 
-- 🔭 Open to **Senior QA Automation Engineer / SDET / Quality Engineer / QA Lead** roles: remote across the EU, or relocation
-- 🌱 Currently learning **Playwright with TypeScript** and AI-assisted testing with **Claude Code** and Playwright's AI agents
+- 💼 Currently **Lead Technical Software Quality** at NTT DATA
+- 🌱 Learning **Playwright with TypeScript** and AI-assisted testing with **Claude Code** and Playwright's AI agents
 - 💬 Ask me about Java test frameworks, Kafka and event-driven testing, API testing (RestAssured, Karate) or CI/CD quality gates
-- 🗣️ Portuguese (native) · English · Spanish
-- 📄 Full CV / Portfolio: [leandrocrescencio.github.io](https://leandrocrescencio.github.io/)
-- 📫 leandrocrescencio@gmail.com
-- 🌍 Based in Málaga, Spain 🇪🇸 (originally from Brazil 🇧🇷)
+- 🌍 Málaga, Spain 🇪🇸 (originally from Brazil 🇧🇷) · Portuguese, English, Spanish
 
 ### ⭐ Highlights
 
@@ -32,8 +29,6 @@ Senior Quality Engineer with **13+ years** in quality assurance and **10 years**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
 
 **Testing & Automation**
 
@@ -46,7 +41,6 @@ Senior Quality Engineer with **13+ years** in quality assurance and **10 years**
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
 
 **Backend, Cloud & DevOps**
 
@@ -58,15 +52,6 @@ Senior Quality Engineer with **13+ years** in quality assurance and **10 years**
 ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
-
-**Databases**
-
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge)
 
 ### 🏆 Certifications
 
@@ -81,11 +66,5 @@ Senior Quality Engineer with **13+ years** in quality assurance and **10 years**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandrocrescencio/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leandrocrescencio@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://leandrocrescencio.github.io/)
-
-</div>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=leandrocrescencio&color=blueviolet&style=for-the-badge&label=Profile+Views)
 
 </div>
